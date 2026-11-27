@@ -59,3 +59,9 @@
 <p>
   <img src="https://skills.syvixor.com/api/icons?i=python,ts,js,css,html,php,docker,git,latex,matlab,react,nodejs,sagemath" alt="Stacks" />
 </p>
+
+<h3>📅 Coding Times</h3>
+
+<p>
+  <img src="https://wakatime.com/share/@SeanDictionary/7580634e-6dbf-4d33-b9ce-783794fe2b7c.svg">
+</p>
